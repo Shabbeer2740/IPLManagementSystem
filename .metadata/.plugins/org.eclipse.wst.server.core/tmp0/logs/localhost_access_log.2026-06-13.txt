@@ -1,0 +1,11 @@
+127.0.0.1 - - [13/Jun/2026:09:57:20 +0530] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [13/Jun/2026:09:57:20 +0530] "GET /IPLManagementSystem/ HTTP/1.1" 404 776
+0:0:0:0:0:0:0:1 - - [13/Jun/2026:09:57:20 +0530] "GET /favicon.ico HTTP/1.1" 404 763
+127.0.0.1 - - [13/Jun/2026:10:02:38 +0530] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [13/Jun/2026:10:02:39 +0530] "GET /IPLManagementSystem/ HTTP/1.1" 404 776
+0:0:0:0:0:0:0:1 - - [13/Jun/2026:10:02:39 +0530] "GET /favicon.ico HTTP/1.1" 404 763
+127.0.0.1 - - [13/Jun/2026:10:03:40 +0530] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [13/Jun/2026:10:03:40 +0530] "GET /IPLManagementSystem/ HTTP/1.1" 404 776
+0:0:0:0:0:0:0:1 - - [13/Jun/2026:10:04:05 +0530] "GET /IPLManagementSystem/login.jsp HTTP/1.1" 200 536
+0:0:0:0:0:0:0:1 - - [13/Jun/2026:10:04:05 +0530] "GET /IPLManagementSystem/css/style.css HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [13/Jun/2026:10:04:05 +0530] "GET /IPLManagementSystem/js/validation.js HTTP/1.1" 304 -

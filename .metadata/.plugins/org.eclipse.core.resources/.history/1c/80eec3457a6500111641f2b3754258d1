@@ -1,0 +1,17 @@
+<servlet>
+    <servlet-name>PlayerServlet</servlet-name>
+    <servlet-class>controller.PlayerServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>PlayerServlet</servlet-name>
+    <url-pattern>/PlayerServlet</url-pattern>
+</servlet-mapping>
+
+<servlet>
+    <servlet-name>MatchServlet</servlet-name>
+    <servlet-class>controller.MatchServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>MatchServlet</servlet-name>
+    <url-pattern>/MatchServlet</url-pattern>
+</servlet-mapping>
